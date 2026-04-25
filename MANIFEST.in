@@ -1,0 +1,35 @@
+# Include/exclude files from distribution
+
+# Include all documentation
+include README.md
+include QUICKSTART.md
+include DEVELOPMENT.md
+include ARCHITECTURE.md
+include DEPENDENCIES.md
+include SUMMARY.md
+include MANIFEST.md
+include CHANGELOG.md
+include PYPI_SETUP.md
+include LICENSE
+include .gitignore
+
+# Include examples
+recursive-include examples *.py
+include examples/__init__.py
+
+# Include tests
+recursive-include tests *.py
+include tests/__init__.py
+
+# Exclude test data and cache
+global-exclude __pycache__
+global-exclude *.pyc
+global-exclude *.pyo
+global-exclude .pytest_cache
+global-exclude .mypy_cache
+global-exclude htmlcov
+
+# Exclude development files
+exclude setup.py
+exclude tox.ini
+exclude .pre-commit-config.yaml
